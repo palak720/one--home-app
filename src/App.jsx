@@ -4,6 +4,7 @@ import { apps, roleAccess } from './data/data';
 import Home from './pages/Home';
 import AppPage from './pages/AppPage';
 import Clients from './pages/Clients';
+import ClientCall from './pages/ClientCall';
 import DesignSystem from './pages/DesignSystem';
 import './layout.css';
 
@@ -36,6 +37,7 @@ export default function App() {
               <Route key={a.id} path={a.path} element={<AppPage appId={a.id} />} />
             ))}
             {roleAccess[role].includes('clients') && <Route path="/clients" element={<Clients />} />}
+            {roleAccess[role].includes('clients') && <Route path="/clients/:id" element={<ClientCall role={role} />} />}
             <Route path="/design" element={<DesignSystem />} />
             <Route path="*" element={<Navigate to="/" />} />
           </Routes>

@@ -17,3 +17,7 @@
   .content { padding: var(--space-3); }
   .cols { grid-template-columns: 1fr; }
 }
+.meta { color: var(--text-soft); font-size: var(--text-sm); margin: 0; }
+.quote { font-size: var(--text-lg); border-left: 4px solid var(--client); padding-left: var(--space-3); margin: 0 0 var(--space-2); }
+.stats { display: flex; gap: var(--space-2); flex-wrap: wrap; margin: var(--space-3) 0; }
+.alert { margin-bottom: var(--space-2); }
